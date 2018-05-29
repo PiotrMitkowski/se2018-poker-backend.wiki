@@ -5,3 +5,4 @@ Production base URL: [http://plpoker-api.azurewebsites.net](http://plpoker-api.a
 
 ## Contents
 1. [RoomsController Reference](https://github.com/PiotrMitkowski/se2018-poker-backend/wiki/RoomsController-Reference)
+2. [ProjectTasksController Reference](https://github.com/PiotrMitkowski/se2018-poker-backend/wiki/Project-Tasks-Controller-Reference)
