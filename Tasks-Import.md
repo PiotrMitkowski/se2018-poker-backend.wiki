@@ -1,0 +1,1 @@
+The tasks can be imported from a CSV file. The required column names are 'Summary' and 'Original Estimiate. The file is compatible with the import/export CSV files in [JIRA](https://www.atlassian.com/software/jira) software.
